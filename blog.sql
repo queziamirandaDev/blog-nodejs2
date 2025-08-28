@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS blog
+  DEFAULT CHARACTER SET utf8mb4
+  DEFAULT COLLATE utf8mb4_unicode_ci;
+
+USE blog;
+
+CREATE TABLE IF NOT EXISTS novoBlog (
+  
+  titulodoblog VARCHAR(255) NOT NULL,
+  textocurtodoblog VARCHAR(255) NOT NULL,
+  conteudodoblog TEXT NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

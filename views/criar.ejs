@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<%- include('./paciais/head.ejs') %>
+<body>
+  <h1><%= titulo %></h1>
+
+  <% if (typeof msg !== 'undefined' && msg) { %>
+    <p><%= msg %></p>
+  <% } %>
+    <div class="criar-conteudo-blog">
+  <form  action="/blog/criar" method="POST">
+    <input type="text" name="titulodoblog" placeholder="Título" />
+    <input type="text" name="textocurtodoblog" placeholder="Texto curto" />
+    <textarea name="conteudodoblog" placeholder="Conteúdo"></textarea>
+    <button type="submit">Salvar</button>
+  </form>
+  </div>
+  <p><a href="/novoBlog">Ver posts</a></p>
+</body>
+</html>
